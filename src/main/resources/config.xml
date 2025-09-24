@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:lang="http://www.springframework.org/schema/lang"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/lang http://www.springframework.org/schema/lang/spring-lang.xsd">
+
+    <bean class="org.example.constructor.Certi" name="certi">
+        <constructor-arg value="Ansari"/>
+
+    </bean>
+    <bean class="org.example.constructor.Person" name="person">
+        <constructor-arg>
+            <value>Afroj</value>
+        </constructor-arg>
+        <constructor-arg>
+            <value>1234</value>
+        </constructor-arg>
+        <constructor-arg ref="certi"/>
+        <constructor-arg>
+            <list>
+                <value>Afroj</value>
+                <value>Aman</value>
+                <value>Shoeb</value>
+                <value>Adil</value>
+                <value>Faiz</value>
+            </list>
+        </constructor-arg>
+
+    </bean>
+    <bean class="org.example.constructor.Adition" name="adition">
+        <constructor-arg value="20" type="double"/>
+        <constructor-arg value="30" type="double"/>
+    </bean>
+
+</beans>
